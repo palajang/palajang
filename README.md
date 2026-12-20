@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>🟢 Open to Software Engineer, Full-Stack, Backend, QA Automation, and AI Engineer roles · Fairfax, VA · Open to remote</b>
+  <b>🟢 Open to Software Engineer, Full-Stack, Backend, QA Automation, and AI Engineer roles · San Deigo, CA · Open to remote</b>
 </p>
 
 ---
